@@ -1,0 +1,2568 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f1f0ec" />
+
+  <!-- SEO Metadata -->
+  <title>BUKAN BOT. — Zulnan Fahrizan | Bukan Sekadar Pakai AI.</title>
+  <meta
+    name="description"
+    content="Personal brand dan portfolio digital Zulnan Fahrizan (BUKAN BOT.). Creative Builder yang bereksperimen dengan AI, membangun produk digital, dan mendokumentasikan proses nyata."
+  />
+  <meta name="author" content="Zulnan Fahrizan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="BUKAN BOT. — Bukan Sekadar Pakai AI." />
+  <meta
+    property="og:description"
+    content="Zulnan Fahrizan — Creative Builder. Eksperimen. Bangun. Buktikan."
+  />
+  <meta property="og:site_name" content="BUKAN BOT." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BUKAN BOT. — Zulnan Fahrizan" />
+  <meta
+    name="twitter:description"
+    content="Bukan Sekadar Pakai AI. Eksperimen. Bangun. Buktikan."
+  />
+
+  <!-- Google Fonts: Instrument Sans, Bebas Neue & Geist Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist+Mono:wght@400;500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F1F0EC',
+            'paper-2': '#E7E6E0',
+            ink: '#0B0B0B',
+            'ink-soft': '#4A4A46',
+            ash: '#83837C',
+            line: '#D6D5CD',
+            lime: '#C6FF00',
+            electric: '#3A35F0',
+          },
+          fontFamily: {
+            sans: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+            condensed: ['"Bebas Neue"', 'sans-serif'],
+            mono: ['"Geist Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --paper: #F1F0EC;
+      --paper-2: #E7E6E0;
+      --ink: #0B0B0B;
+      --ink-soft: #4A4A46;
+      --ash: #83837C;
+      --line: #D6D5CD;
+      --lime: #C6FF00;
+      --electric: #3A35F0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-block: 5.5rem;
+    }
+
+    html,
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'Instrument Sans', system-ui, sans-serif;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background-color: var(--lime);
+      color: var(--ink);
+    }
+
+    /* Reference Typography Helpers */
+    .display-tight {
+      font-family: 'Instrument Sans', system-ui, sans-serif;
+      letter-spacing: -0.045em;
+      line-height: 0.88;
+      text-wrap: balance;
+    }
+
+    .font-condensed-statement {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.01em;
+      line-height: 0.92;
+      text-transform: uppercase;
+    }
+
+    .eyebrow {
+      font-family: 'Geist Mono', monospace;
+      font-size: 0.6875rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    /* Animated Editorial Hairline Link Underline */
+    .editorial-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .editorial-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1.5px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .editorial-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Circular Action Arrow Hover Micro-interaction (Reference Style) */
+    .arrow-circle {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .arrow-circle svg {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .group:hover .arrow-circle svg,
+    a:hover .arrow-circle svg,
+    button:hover .arrow-circle svg {
+      transform: rotate(45deg);
+    }
+
+    /* Hero Multi-Stop Fade into Warm Paper (#F1F0EC) */
+    .hero-paper-fade {
+      background: linear-gradient(
+        to bottom,
+        rgba(241, 240, 236, 0) 0%,
+        rgba(241, 240, 236, 0.04) 12%,
+        rgba(241, 240, 236, 0.12) 24%,
+        rgba(241, 240, 236, 0.26) 36%,
+        rgba(241, 240, 236, 0.45) 48%,
+        rgba(241, 240, 236, 0.66) 60%,
+        rgba(241, 240, 236, 0.84) 74%,
+        rgba(241, 240, 236, 0.96) 88%,
+        #F1F0EC 100%
+      );
+    }
+
+    /* Hero Portrait Bottom Dissolve & Editorial Contrast */
+    .hero-portrait-treatment {
+      filter: contrast(1.04) saturate(1.05);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 1) 62%,
+        rgba(0, 0, 0, 0.88) 73%,
+        rgba(0, 0, 0, 0.45) 86%,
+        rgba(0, 0, 0, 0) 99%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 1) 62%,
+        rgba(0, 0, 0, 0.88) 73%,
+        rgba(0, 0, 0, 0.45) 86%,
+        rgba(0, 0, 0, 0) 99%
+      );
+    }
+
+    /* Hero Entrance Animations */
+    @keyframes heroReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes heroHaloPop {
+      0% {
+        opacity: 0;
+        transform: scale(0.86);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes heroPortraitSettle {
+      0% {
+        opacity: 0;
+        transform: translateY(20px) scale(1.03);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .hero-stagger {
+      opacity: 0;
+      animation: heroReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-d1 { animation-delay: 0.08s; }
+    .hero-d2 { animation-delay: 0.18s; }
+    .hero-d3 { animation-delay: 0.28s; }
+    .hero-d4 { animation-delay: 0.38s; }
+
+    .hero-halo-anim {
+      opacity: 0;
+      animation: heroHaloPop 1s cubic-bezier(0.16, 1, 0.3, 1) 0.06s forwards;
+    }
+
+    .hero-portrait-anim {
+      opacity: 0;
+      animation: heroPortraitSettle 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+    }
+
+    /* Masked Word-Clip & Rotate Reveal (Reference #about / #skills Style) */
+    .word-clip {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.06em;
+      margin-bottom: -0.06em;
+    }
+
+    .word-inner {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(108%) rotate(3.5deg);
+      transform-origin: left bottom;
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .word-reveal.is-visible .word-inner {
+      opacity: 1;
+      transform: translateY(0) rotate(0deg);
+    }
+
+    /* Blur + TranslateY Staggered Reveal (Reference #works Card Style) */
+    .blur-reveal {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateY(20px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+        filter 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, filter, transform;
+    }
+
+    .blur-reveal.is-visible {
+      opacity: 1;
+      filter: blur(0px);
+      transform: translateY(0);
+    }
+
+    /* Classic Subtle Fade-Up Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Adaptive Header States */
+    #site-header {
+      color: #F1F0EC;
+      background-color: transparent;
+      border-bottom-color: transparent;
+    }
+
+    #site-header.header-on-paper {
+      color: #0B0B0B;
+      background-color: rgba(241, 240, 236, 0.88);
+      border-bottom-color: rgba(214, 213, 205, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    #site-header.header-on-dark {
+      color: #F1F0EC;
+      background-color: rgba(11, 11, 11, 0.88);
+      border-bottom-color: rgba(241, 240, 236, 0.12);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    #site-header.header-on-paper #hamburger-btn {
+      border-color: rgba(11, 11, 11, 0.18);
+      color: #0B0B0B;
+    }
+
+    #site-header.header-on-paper #hamburger-btn:hover {
+      background-color: #0B0B0B;
+      border-color: #0B0B0B;
+      color: #C6FF00;
+    }
+
+    #site-header.header-on-paper .header-brand-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #0B0B0B;
+      color: #C6FF00;
+      padding: 0 0.25rem;
+      border-radius: 0.2rem;
+      margin-left: 0.15rem;
+    }
+
+    /* Hamburger Drawer Motion */
+    .drawer-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer-panel {
+      transform: translateX(100%);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .drawer-panel.is-open {
+      transform: translateX(0);
+    }
+
+    /* Floating Bottom Dock Active State */
+    .dock-link {
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    .dock-link.is-active {
+      background-color: #0B0B0B;
+      color: #C6FF00;
+    }
+
+    /* Footer Stepped Spectrum Glow (Reference Footer Signature) */
+    .footer-glow-wrap {
+      pointer-events: none;
+      transform-origin: bottom center;
+      will-change: transform, opacity;
+    }
+
+    .glow-col {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      height: 100%;
+    }
+
+    /* Custom Morphing Cursor (Desktop Fine Pointer Only) */
+    @media (hover: hover) and (pointer: fine) {
+      body.custom-cursor-active,
+      body.custom-cursor-active a,
+      body.custom-cursor-active button,
+      body.custom-cursor-active label {
+        cursor: none !important;
+      }
+    }
+
+    #custom-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0);
+      transition: opacity 0.2s ease;
+      will-change: transform;
+    }
+
+    #custom-cursor-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background-color: #C6FF00;
+      color: #0B0B0B;
+      border: 1px solid rgba(11, 11, 11, 0.22);
+      font-family: 'Geist Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+      transition: width 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+        height 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+        background-color 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    #custom-cursor.has-label #custom-cursor-pill {
+      width: 68px;
+      height: 68px;
+      background-color: #C6FF00;
+      color: #0B0B0B;
+      border-color: #0B0B0B;
+    }
+
+    #custom-cursor.is-pointer:not(.has-label) #custom-cursor-pill {
+      width: 24px;
+      height: 24px;
+      background-color: rgba(198, 255, 0, 0.85);
+    }
+
+    /* Optimize offscreen rendering */
+    .perf-section {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+    }
+
+    /* Respect prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal,
+      .blur-reveal,
+      .word-inner,
+      .hero-stagger,
+      .hero-halo-anim,
+      .hero-portrait-anim {
+        opacity: 1 !important;
+        filter: none !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+      .drawer-panel,
+      .drawer-backdrop,
+      .arrow-circle,
+      .arrow-circle svg,
+      .editorial-link::after {
+        transition: none !important;
+      }
+      #custom-cursor {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-paper text-ink selection:bg-lime selection:text-ink">
+  <!-- =========================================================
+       TOP SCROLL PROGRESS BAR (2px)
+       ========================================================= -->
+  <div
+    id="scroll-progress-bar"
+    aria-hidden="true"
+    class="fixed inset-x-0 top-0 z-50 h-[2.5px] origin-left bg-lime transition-colors duration-300"
+    style="transform: scaleX(0);"
+  ></div>
+
+  <!-- =========================================================
+       CUSTOM MORPHING CURSOR (DESKTOP FINE POINTER)
+       ========================================================= -->
+  <div id="custom-cursor" aria-hidden="true">
+    <div id="custom-cursor-pill">
+      <span id="custom-cursor-text" class="opacity-0 transition-opacity duration-150"></span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SECTION A — ADAPTIVE EDITORIAL HEADER
+       ========================================================= -->
+  <header
+    id="site-header"
+    class="fixed top-0 left-0 right-0 z-40 w-full border-b transition-colors duration-300"
+  >
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-6">
+      <!-- Brand Wordmark -->
+      <a
+        href="#top"
+        class="font-display font-bold text-base sm:text-lg tracking-[-0.03em] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime rounded-sm py-1 inline-flex items-center"
+        aria-label="BUKAN BOT. — Beranda"
+      >
+        <span>BUKAN BOT</span><span class="header-brand-dot text-lime transition-colors">.</span>
+      </a>
+
+      <!-- Minimal Editorial In-Page Nav (Desktop — Uppercase Tracked Mono/Display Hybrid) -->
+      <nav aria-label="Navigasi halaman" class="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-[0.14em] opacity-80">
+        <a href="#about" class="hover:opacity-100 transition-opacity py-1 editorial-link">Tentang</a>
+        <a href="#what-i-build" class="hover:opacity-100 transition-opacity py-1 editorial-link">Fokus</a>
+        <a href="#projects" class="hover:opacity-100 transition-opacity py-1 editorial-link">Project</a>
+        <a href="#collaborate" class="hover:opacity-100 transition-opacity py-1 editorial-link">Kolaborasi</a>
+      </nav>
+
+      <!-- Top-Right Hamburger Menu (External Websites Ecosystem) -->
+      <button
+        id="hamburger-btn"
+        type="button"
+        aria-label="Buka menu website eksternal"
+        aria-expanded="false"
+        aria-controls="external-drawer"
+        class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-full border border-paper/25 hover:border-lime hover:text-lime transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+      >
+        <span class="hidden sm:inline font-mono text-[11px] uppercase tracking-[0.14em]">Menu</span>
+        <span class="flex flex-col justify-center items-end gap-[4.5px] w-4 h-3.5" aria-hidden="true">
+          <span class="w-4 h-[1.5px] bg-current"></span>
+          <span class="w-2.5 h-[1.5px] bg-current"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       FLOATING BOTTOM PILL DOCK (REFERENCE NAVIGATION UX)
+       ========================================================= -->
+  <nav
+    id="floating-dock"
+    aria-label="Navigasi bagian"
+    class="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-40 rounded-full border border-line/80 bg-paper/90 p-1.5 shadow-[0_14px_40px_-10px_rgba(11,11,11,0.32)] backdrop-blur-xl flex items-center gap-1"
+  >
+    <a
+      href="#top"
+      data-dock-target="top"
+      title="Beranda"
+      aria-label="Beranda"
+      class="dock-link is-active size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+      </svg>
+    </a>
+    <a
+      href="#about"
+      data-dock-target="about"
+      title="Tentang & Perjalanan"
+      aria-label="Tentang dan Perjalanan"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 7.5a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0zM4.5 20.25a7.5 7.5 0 0 1 15 0" />
+      </svg>
+    </a>
+    <a
+      href="#what-i-build"
+      data-dock-target="what-i-build"
+      title="What I Build"
+      aria-label="Fokus yang dibangun"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 9l8-4.5M12 12v9M12 12L4 7.5" />
+      </svg>
+    </a>
+    <a
+      href="#projects"
+      data-dock-target="projects"
+      title="Featured Projects"
+      aria-label="Featured Projects"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <rect width="7" height="7" x="3.5" y="3.5" rx="1.5" />
+        <rect width="7" height="7" x="13.5" y="3.5" rx="1.5" />
+        <rect width="7" height="7" x="3.5" y="13.5" rx="1.5" />
+        <rect width="7" height="7" x="13.5" y="13.5" rx="1.5" />
+      </svg>
+    </a>
+    <a
+      href="#collaborate"
+      data-dock-target="collaborate"
+      title="Let's Collaborate"
+      aria-label="Kolaborasi dan Kontak"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 7.5A2.5 2.5 0 0 1 5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9zm0 0l9 6 9-6" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       HAMBURGER DRAWER — EXTERNAL WEBSITES & SERVICES
+       ========================================================= -->
+  <div
+    id="drawer-backdrop"
+    class="drawer-backdrop fixed inset-0 z-50 bg-ink/70 backdrop-blur-sm"
+    aria-hidden="true"
+  ></div>
+
+  <aside
+    id="external-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    class="drawer-panel fixed top-0 right-0 z-50 h-full w-full sm:w-[460px] bg-ink text-paper border-l border-paper/15 flex flex-col justify-between p-6 sm:p-10 overflow-y-auto"
+  >
+    <div>
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between pb-6 border-b border-paper/15">
+        <div>
+          <p class="eyebrow text-paper/45">Ekosistem Eksternal</p>
+          <h2 id="drawer-title" class="font-display font-bold text-lg tracking-[-0.02em] text-paper mt-1">
+            BUKAN BOT<span class="text-lime">.</span>
+          </h2>
+        </div>
+        <button
+          id="close-drawer-btn"
+          type="button"
+          aria-label="Tutup menu"
+          class="w-10 h-10 rounded-full border border-paper/20 flex items-center justify-center text-paper hover:border-lime hover:bg-lime hover:text-ink transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- External Websites Index (Populated from SITE_CONFIG) -->
+      <div class="mt-8">
+        <p class="eyebrow text-paper/45 mb-3">
+          Website &amp; layanan lainnya
+        </p>
+        <ul id="external-links-list" class="divide-y divide-paper/15 border-t border-b border-paper/15">
+          <!-- Rendered via JS -->
+        </ul>
+      </div>
+
+      <!-- Mobile In-Page Jump Links -->
+      <div class="mt-8 md:hidden">
+        <p class="eyebrow text-paper/45 mb-3">
+          Di halaman ini
+        </p>
+        <div class="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm text-paper/80">
+          <a href="#about" class="drawer-inpage-link hover:text-lime py-1">Tentang &amp; Perjalanan</a>
+          <a href="#what-i-build" class="drawer-inpage-link hover:text-lime py-1">Yang Gua Bangun</a>
+          <a href="#projects" class="drawer-inpage-link hover:text-lime py-1">Featured Projects</a>
+          <a href="#collaborate" class="drawer-inpage-link text-lime py-1">Let's Collaborate</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="mt-10 pt-5 border-t border-paper/15 flex items-center justify-between text-xs text-paper/50 font-mono">
+      <span>Zulnan Fahrizan</span>
+      <span class="text-lime">Eksperimen. Bangun. Buktikan.</span>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="top">
+    <!-- =======================================================
+         SECTION B — DARK SHADER HERO WITH HALO & PAPER FADE
+         ======================================================= -->
+    <section
+      id="hero-section"
+      class="relative min-h-[100svh] w-full bg-ink text-paper overflow-hidden flex flex-col justify-between pt-20"
+    >
+      <!-- Animated Procedural Grainy Shader Canvas (Reference Hero Motif) -->
+      <canvas
+        id="hero-shader-canvas"
+        aria-hidden="true"
+        class="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-95"
+      ></canvas>
+
+      <!-- Multi-Stop Smooth Dissolve into Warm Paper (#F1F0EC) at Bottom -->
+      <div
+        class="hero-paper-fade absolute inset-x-0 bottom-0 top-[56%] lg:top-[72%] z-20 pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Half-Body Portrait + Acid-Lime Halo Focal Layer -->
+      <div
+        id="hero-bg-layer"
+        class="absolute inset-0 z-10 pointer-events-none flex items-end justify-center lg:justify-end"
+        aria-hidden="true"
+      >
+        <div class="relative w-full max-w-7xl mx-auto h-full flex items-start lg:items-end justify-center lg:justify-end pt-14 sm:pt-16 lg:pt-0">
+          <!-- Iconic Circular Acid-Lime Halo behind Portrait -->
+          <div
+            id="hero-halo-circle"
+            class="hero-halo-anim absolute top-[13%] sm:top-[14%] lg:top-auto lg:bottom-[14%] lg:right-[6%] w-[240px] h-[240px] sm:w-[320px] sm:h-[320px] lg:w-[480px] lg:h-[480px] rounded-full bg-lime/90 shadow-[0_0_120px_rgba(198,255,0,0.28)]"
+          ></div>
+
+          <!-- Zulnan Half-Body Portrait -->
+          <img
+            id="hero-portrait-img"
+            src="./1091127.png"
+            alt="Potret setengah badan Zulnan Fahrizan — BUKAN BOT."
+            onerror="window.__portraitLoadFailed = true;"
+            class="hero-portrait-anim hero-portrait-treatment relative z-10 h-[53svh] sm:h-[60svh] lg:h-[88svh] lg:max-h-[820px] w-auto max-w-full object-contain object-bottom lg:mr-[4%] transition-opacity duration-500"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+      </div>
+
+      <!-- Preview Photo Loader (Preserved UX if ./1091127.png is missing in local preview) -->
+      <div
+        id="portrait-upload-fallback"
+        class="hidden absolute top-20 sm:top-24 right-5 sm:right-10 z-30 flex flex-col items-end gap-2"
+      >
+        <div class="flex items-center gap-2">
+          <label
+            for="portrait-file-input"
+            class="cursor-pointer inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ink/90 border border-lime/70 text-lime text-xs font-medium hover:bg-lime hover:text-ink transition-colors shadow-lg"
+          >
+            <span>Pilih Foto Hero</span>
+            <input id="portrait-file-input" type="file" accept="image/*" class="sr-only" />
+          </label>
+          <button
+            id="toggle-url-input-btn"
+            type="button"
+            class="px-3 py-2 rounded-full bg-ink/90 border border-paper/30 text-paper/90 text-xs hover:border-lime hover:text-lime transition-colors shadow-lg"
+          >
+            Pakai URL
+          </button>
+        </div>
+
+        <div
+          id="portrait-url-bar"
+          class="hidden flex items-center gap-2 p-1.5 rounded-full bg-ink/95 border border-paper/25 shadow-xl w-[260px] sm:w-[300px]"
+        >
+          <input
+            id="portrait-url-input"
+            type="url"
+            placeholder="Tempel link gambar (https://...)"
+            class="flex-1 bg-transparent px-3 py-1 text-xs text-paper placeholder:text-paper/40 focus:outline-none"
+          />
+          <button
+            id="apply-url-btn"
+            type="button"
+            class="px-3 py-1.5 rounded-full bg-lime text-ink text-xs font-medium hover:bg-paper transition-colors shrink-0"
+          >
+            Pasang
+          </button>
+        </div>
+      </div>
+
+      <!-- Spacer so Portrait & Halo Remain Clearly Visible Above Foreground Composition -->
+      <div class="flex-1 min-h-[36svh] sm:min-h-[40svh] lg:min-h-[14vh]"></div>
+
+      <!-- Foreground Editorial Composition -->
+      <div class="relative z-30 max-w-7xl mx-auto w-full px-5 sm:px-10 pb-8 sm:pb-12">
+        <!-- Human Identity Badge -->
+        <div class="hero-stagger hero-d1 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3.5 py-1.5 rounded-full bg-ink/75 backdrop-blur-md border border-paper/15 text-xs sm:text-sm text-paper/85 mb-5">
+          <span class="w-2 h-2 rounded-full bg-lime animate-pulse" aria-hidden="true"></span>
+          <span class="font-semibold text-paper">Zulnan Fahrizan</span>
+          <span class="text-paper/35" aria-hidden="true">&middot;</span>
+          <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-lime">Creative Builder / AI Experiments</span>
+        </div>
+
+        <!-- Sculptural Reference-Style Display Headline -->
+        <h1 class="hero-stagger hero-d2 display-tight font-extrabold text-[clamp(2.85rem,9vw,6.8rem)] text-paper drop-shadow-[0_6px_28px_rgba(11,11,11,0.65)] max-w-4xl mb-5 sm:mb-7">
+          Bukan Sekadar<br />
+          Pakai <span class="text-lime">AI.</span>
+        </h1>
+
+        <!-- Supporting Copy & CTAs -->
+        <div class="hero-stagger hero-d3 max-w-xl">
+          <p class="text-base sm:text-lg font-normal leading-relaxed text-paper/90 drop-shadow-[0_2px_12px_rgba(11,11,11,0.75)] mb-6 sm:mb-8">
+            Gua bereksperimen, membangun produk digital, dan mendokumentasikan proses mengubah ide menjadi sesuatu yang nyata.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+            <a
+              href="#projects"
+              data-cursor-label="Lihat"
+              class="group inline-flex items-center justify-between sm:justify-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-lime text-ink font-semibold text-sm hover:bg-paper transition-colors shadow-[0_10px_30px_-10px_rgba(198,255,0,0.65)]"
+            >
+              <span>Explore My Work</span>
+              <span class="arrow-circle size-8 rounded-full bg-ink text-lime flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </a>
+            <a
+              href="#collaborate"
+              class="group inline-flex items-center justify-between sm:justify-center gap-3 px-6 py-3.5 rounded-full bg-ink/80 backdrop-blur-md border border-paper/25 text-paper font-medium text-sm hover:border-lime hover:text-lime transition-colors"
+            >
+              <span>Let's Collaborate</span>
+              <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Hero Metadata Strip (Crisp Ink over Warm Paper Fade) -->
+        <div class="hero-stagger hero-d4 mt-10 pt-4 border-t border-ink/15 flex flex-wrap items-center justify-between gap-4 text-xs text-ink font-mono">
+          <div class="flex items-center gap-4">
+            <span class="uppercase tracking-[0.14em] font-semibold">BUKAN BOT.</span>
+            <span class="text-ink/35" aria-hidden="true">/</span>
+            <span class="text-ink-soft">Eksperimen. Bangun. Buktikan.</span>
+          </div>
+          <a href="#about" class="hidden sm:inline-flex items-center gap-1.5 text-ink hover:text-electric transition-colors uppercase tracking-[0.14em]">
+            <span>Scroll ke bawah</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION C — ABOUT ME & MY JOURNEY (WARM PAPER EDITORIAL)
+         ======================================================= -->
+    <section id="about" class="perf-section py-20 sm:py-28 lg:py-36 bg-paper text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Reference Top 12-Col Statement Composition -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-end pb-16 sm:pb-24 border-b border-line">
+          <div class="md:col-span-8">
+            <p class="eyebrow mb-4">01 &mdash; Tentang &amp; Perjalanan</p>
+            <h2
+              class="word-reveal font-condensed-statement text-[clamp(3rem,7.2vw,6.25rem)] text-ink"
+              data-word-reveal
+            >
+              Belajar di depan layar,
+              <span class="inline box-decoration-clone rounded-md bg-lime px-2.5 py-0.5 text-ink">bangun di dunia nyata.</span>
+            </h2>
+          </div>
+
+          <div class="md:col-span-4 space-y-6 reveal">
+            <p class="text-base sm:text-lg font-normal text-ink-soft leading-relaxed">
+              Catatan jujur dari proses mencoba, gagal, membongkar ulang, dan membangun karya digital dengan bantuan AI.
+            </p>
+            <a
+              href="#projects"
+              class="group inline-flex items-center gap-3 text-sm font-semibold text-ink"
+            >
+              <span class="editorial-link">Lihat karyanya</span>
+              <span class="arrow-circle size-11 rounded-full border border-ink/25 flex items-center justify-center group-hover:bg-ink group-hover:text-lime group-hover:border-ink">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Narrative Essay & 4 Principles -->
+        <div class="pt-14 sm:pt-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <!-- Left Sticky Narrative Anchor -->
+          <div class="lg:col-span-4 lg:sticky lg:top-28 reveal">
+            <p class="eyebrow mb-3">Filosofi Kerja</p>
+            <p class="display-tight text-2xl sm:text-3xl font-semibold text-ink mb-4">
+              Teknologi cuma pengungkit. Rasa dan eksekusi tetap manusia.
+            </p>
+            <p class="text-sm text-ash leading-relaxed">
+              Dokumentasi terbuka dari eksperimen AI harian hingga sistem bisnis kreatif yang berjalan nyata.
+            </p>
+          </div>
+
+          <!-- Right Narrative & Recessed Principles Grid -->
+          <div class="lg:col-span-8 space-y-12">
+            <div class="reveal space-y-6 text-base sm:text-[1.125rem] font-normal leading-[1.8] text-ink-soft">
+              <p>
+                Gua <strong class="font-semibold text-ink">Zulnan Fahrizan</strong>. Di balik <strong class="font-semibold text-ink">BUKAN BOT.</strong>, semuanya berawal dari rasa penasaran sederhana: gimana caranya AI nggak cuma berhenti jadi tren atau mainan prompt sesaat, tapi beneran jadi alat buat membangun produk digital dan bisnis kreatif yang hidup.
+              </p>
+              <p>
+                Perjalanannya nggak mulus. Banyak ide yang terdengar rapi di kepala, tapi berantakan pas dieksekusi. Ada AI-powered workflow yang gagal jalan, eksperimen yang buntu, sampai produk yang harus diulang dari nol. Justru dari proses <em>trial and error</em> itulah gua menemukan pola kerja yang benar-benar kepakai.
+              </p>
+              <p>
+                Teknologi cuma alat pengungkit—arah, rasa, dan eksekusinya tetap di tangan manusia. Karena itu gua mendokumentasikan prosesnya apa adanya: dari belajar AI, merakit sistem kerja, membangun produk digital, sampai melihat mana yang berhasil dan mana yang gagal di lapangan.
+              </p>
+            </div>
+
+            <!-- 4 Principles in Reference Recessed Paper-2 Bento Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/55 hover:bg-paper-2 transition-colors p-6 sm:p-7">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  01 &middot; Eksperimen AI
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Menguji tools dan workflow AI secara langsung untuk kebutuhan kreatif dan produksi harian.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/55 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 80ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  02 &middot; Trial &amp; Error
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Mencatat kegagalan sama jujurnya dengan hasil jadi—setiap iterasi jadi fondasi langkah berikutnya.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/55 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 140ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  03 &middot; AI-Powered Workflow
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Merancang sistem kerja yang lebih cepat dan rapi tanpa menghilangkan sentuhan manusia.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/55 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 200ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  04 &middot; Creative Business
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Mengubah kumpulan eksperimen dan produk digital menjadi ekosistem bisnis kreatif yang nyata.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION D — WHAT I BUILD (REFERENCE BENTO + DRAFTING DIVIDER)
+         ======================================================= -->
+    <section id="what-i-build" class="perf-section pt-8 pb-20 sm:pb-28 bg-paper text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Section Heading with Word-Clip Reveal -->
+        <div class="mb-12 sm:mb-16 max-w-4xl">
+          <p class="eyebrow mb-4">02 &mdash; What I Build</p>
+          <h2
+            class="word-reveal display-tight text-[clamp(2.4rem,6.5vw,5.25rem)] font-semibold text-ink"
+            data-word-reveal
+          >
+            Tiga fokus yang sedang gua bangun.
+          </h2>
+        </div>
+
+        <!-- Bento Grid Layout (Reference #skills Recessed Card Style) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <!-- Focus 01 (Span 2 on Desktop) -->
+          <article class="blur-reveal lg:col-span-2 rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col justify-between gap-8 group">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <div class="size-11 rounded-xl bg-ink text-lime flex items-center justify-center transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456z" />
+                  </svg>
+                </div>
+                <span class="font-mono text-xs text-ash">01</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Prompting</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Content Workflow</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">R&amp;D</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink mb-2">
+                AI &amp; Creative Experiments
+              </h3>
+              <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft max-w-xl">
+                Eksperimen AI untuk membantu proses kreatif, produksi konten, dan workflow digital.
+              </p>
+            </div>
+          </article>
+
+          <!-- Focus 02 -->
+          <article class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col justify-between gap-8 group" style="transition-delay: 90ms;">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <div class="size-11 rounded-xl bg-ink text-lime flex items-center justify-center transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                  </svg>
+                </div>
+                <span class="font-mono text-xs text-ash">02</span>
+              </div>
+              <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Web &amp; Tools</span>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink mb-2">
+                Digital Products
+              </h3>
+              <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft">
+                Membangun dan mengembangkan produk digital yang memiliki nilai dan kegunaan.
+              </p>
+            </div>
+          </article>
+
+          <!-- Focus 03 (Full-width highlight Bento row on lg) -->
+          <article class="blur-reveal md:col-span-2 lg:col-span-3 rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 group" style="transition-delay: 160ms;">
+            <div class="flex items-start sm:items-center gap-4 sm:gap-5">
+              <div class="size-12 rounded-xl bg-ink text-lime flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25zM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25z" />
+                </svg>
+              </div>
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="font-mono text-xs text-ash">03</span>
+                  <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink">
+                    Creative Business &amp; Systems
+                  </h3>
+                </div>
+                <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft">
+                  Membangun sistem kerja, workflow, AI agents, dan bisnis kreatif.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">AI Agents</span>
+              <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Automation</span>
+              <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Studio Ecosystem</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Figma / Drafting-Inspired Divider with Anchor Handles (Reference Motif) -->
+        <div class="relative mt-20 sm:mt-28 flex items-center" aria-hidden="true">
+          <span class="size-3.5 bg-paper border-2 border-ink shrink-0"></span>
+          <div class="w-full border-b-2 border-line"></div>
+          <span class="size-3.5 bg-paper border-2 border-ink shrink-0"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION E — FEATURED PROJECTS (ELEVATED WHITE CARDS)
+         ======================================================= -->
+    <section id="projects" class="perf-section py-16 sm:py-24 lg:py-28 bg-paper text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Centered Reference Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-20">
+          <p class="eyebrow mb-3">03 &mdash; Featured Projects</p>
+          <h2
+            class="word-reveal display-tight text-[clamp(2.25rem,5.5vw,3.5rem)] font-semibold text-ink mb-4"
+            data-word-reveal
+          >
+            Karya &amp; Project.
+          </h2>
+          <p class="reveal text-sm sm:text-base font-normal text-ink-soft leading-relaxed">
+            Project nyata yang sedang dan pernah dibangun—bisa langsung dibuka atau dilihat ringkasannya.
+          </p>
+        </div>
+
+        <!-- 2-Column Elevated White Cards Grid -->
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+          <!-- PROJECT 01: ClipON -->
+          <article class="blur-reveal rounded-[1.75rem] bg-white p-2.5 shadow-[0_24px_60px_-28px_rgba(11,11,11,0.24)] border border-line/60 flex flex-col justify-between">
+            <div>
+              <!-- Dark 4:3 Thumbnail Preview with Hover Zoom + Custom Cursor -->
+              <a
+                href="https://clipon-verse-mu.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                aria-label="Buka live website ClipON"
+                class="group block aspect-[4/3] w-full bg-ink text-paper rounded-[1.375rem] relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+              >
+                <!-- Editorial Fallback Backdrop while Preview Image Loads -->
+                <div class="absolute inset-0 p-7 flex flex-col justify-between z-0">
+                  <div class="flex items-center justify-between text-xs text-paper/55 font-mono">
+                    <span>DIGITAL PLATFORM</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-lime text-ink font-semibold text-[10px]">LIVE</span>
+                  </div>
+                  <div>
+                    <p class="display-tight font-bold text-4xl sm:text-5xl text-paper">
+                      ClipON<span class="text-lime">.</span>
+                    </p>
+                    <p class="text-xs text-paper/55 font-mono mt-2">
+                      clipon-verse-mu.vercel.app
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Static Hero Snapshot (Full ClipON Hero Only, Zero Cropping) -->
+                <img
+                  src="./preview-clipon.png"
+                  alt="Preview hero website ClipON"
+                  loading="lazy"
+                  decoding="async"
+                  onload="this.classList.remove('opacity-0')"
+                  onerror="this.style.display='none'"
+                  class="relative z-10 w-full h-full object-cover object-center opacity-0 transition-all duration-500 ease-out group-hover:scale-[1.03]"
+                />
+
+                <!-- LIVE Accent Pill -->
+                <span class="absolute top-3.5 left-3.5 z-20 px-2.5 py-1 rounded-full bg-lime text-ink font-mono text-[10px] font-semibold uppercase tracking-[0.12em] shadow-sm">
+                  Live
+                </span>
+              </a>
+
+              <!-- Card Body -->
+              <div class="px-4 pt-6 pb-4">
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <h3 class="text-2xl font-semibold tracking-[-0.02em] text-ink">
+                    ClipON
+                  </h3>
+                  <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-ash">
+                    Digital Platform
+                  </span>
+                </div>
+
+                <p class="text-sm font-normal leading-relaxed text-ink-soft mb-6">
+                  Platform digital dengan dua konsep utama: katalog produk digital melalui ClipON Store dan kebebasan membangun tampilan toko atau brand sendiri lewat ClipON Web Editor.
+                </p>
+
+                <!-- Reference 3-Column Spec / Metric Strip -->
+                <dl class="grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                  <div>
+                    <dt class="text-ash mb-1">Produk</dt>
+                    <dd class="font-semibold text-electric">ClipON Store</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Builder</dt>
+                    <dd class="font-semibold text-ink">Web Editor</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Status</dt>
+                    <dd class="font-semibold text-ink">Live App</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Card Footer Actions (Preserves View Project + Ringkasan Modal UX) -->
+            <div class="px-4 pb-4 flex items-center justify-between gap-3">
+              <button
+                type="button"
+                data-project-id="clipon"
+                data-cursor-label="Detail"
+                class="project-modal-trigger inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-xs font-semibold transition-colors"
+              >
+                <span>Ringkasan</span>
+              </button>
+
+              <a
+                href="https://clipon-verse-mu.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                class="group inline-flex items-center gap-2.5 text-xs font-semibold text-ink"
+              >
+                <span class="editorial-link">View Project</span>
+                <span class="arrow-circle size-11 rounded-full bg-ink text-lime flex items-center justify-center group-hover:bg-lime group-hover:text-ink border border-ink">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: Nexa Creative Studio -->
+          <article class="blur-reveal rounded-[1.75rem] bg-white p-2.5 shadow-[0_24px_60px_-28px_rgba(11,11,11,0.24)] border border-line/60 flex flex-col justify-between" style="transition-delay: 110ms;">
+            <div>
+              <!-- Dark 4:3 Thumbnail Preview with Hover Zoom + Custom Cursor -->
+              <a
+                href="https://nexacreativestudio-clipon.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                aria-label="Buka live website Nexa Creative Studio"
+                class="group block aspect-[4/3] w-full bg-ink text-paper rounded-[1.375rem] relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+              >
+                <!-- Editorial Fallback Backdrop while Preview Image Loads -->
+                <div class="absolute inset-0 p-7 flex flex-col justify-between z-0">
+                  <div class="flex items-center justify-between text-xs text-paper/55 font-mono">
+                    <span>CREATIVE ECOSYSTEM</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-lime text-ink font-semibold text-[10px]">LIVE</span>
+                  </div>
+                  <div>
+                    <p class="display-tight font-bold text-4xl sm:text-5xl text-paper">
+                      Nexa<span class="text-lime">.</span>
+                    </p>
+                    <p class="text-xs text-paper/55 font-mono mt-2">
+                      nexacreativestudio-clipon.vercel.app
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Static Hero Snapshot (Full 1440px Nexa Hero, Uncropped) -->
+                <img
+                  src="./preview-nexa.png"
+                  alt="Preview website Nexa Creative Studio"
+                  loading="lazy"
+                  decoding="async"
+                  onload="this.classList.remove('opacity-0')"
+                  onerror="this.style.display='none'"
+                  class="relative z-10 w-full h-full object-cover object-center opacity-0 transition-all duration-500 ease-out group-hover:scale-[1.03]"
+                />
+
+                <!-- LIVE Accent Pill -->
+                <span class="absolute top-3.5 left-3.5 z-20 px-2.5 py-1 rounded-full bg-lime text-ink font-mono text-[10px] font-semibold uppercase tracking-[0.12em] shadow-sm">
+                  Live
+                </span>
+              </a>
+
+              <!-- Card Body -->
+              <div class="px-4 pt-6 pb-4">
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <h3 class="text-2xl font-semibold tracking-[-0.02em] text-ink">
+                    Nexa Creative Studio
+                  </h3>
+                  <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-ash">
+                    Creative Ecosystem
+                  </span>
+                </div>
+
+                <p class="text-sm font-normal leading-relaxed text-ink-soft mb-6">
+                  Creative business ecosystem yang berfokus pada layanan kreatif, media, dan digital labs—menggabungkan pendekatan kreatif manusia dengan sistem kerja dan eksperimen digital modern.
+                </p>
+
+                <!-- Reference 3-Column Spec / Metric Strip -->
+                <dl class="grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                  <div>
+                    <dt class="text-ash mb-1">Pilar</dt>
+                    <dd class="font-semibold text-electric">3 Studio</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Fokus</dt>
+                    <dd class="font-semibold text-ink">Media &amp; Labs</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Status</dt>
+                    <dd class="font-semibold text-ink">Live App</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Card Footer Actions (Preserves View Project + Ringkasan Modal UX) -->
+            <div class="px-4 pb-4 flex items-center justify-between gap-3">
+              <button
+                type="button"
+                data-project-id="nexa"
+                data-cursor-label="Detail"
+                class="project-modal-trigger inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-xs font-semibold transition-colors"
+              >
+                <span>Ringkasan</span>
+              </button>
+
+              <a
+                href="https://nexacreativestudio-clipon.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                class="group inline-flex items-center gap-2.5 text-xs font-semibold text-ink"
+              >
+                <span class="editorial-link">View Project</span>
+                <span class="arrow-circle size-11 rounded-full bg-ink text-lime flex items-center justify-center group-hover:bg-lime group-hover:text-ink border border-ink">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: BUKAN BOT — Free Resource (Centered Odd Last Card, Reference Motif) -->
+          <article class="blur-reveal md:last:odd:col-span-2 md:last:odd:w-[calc(50%-1rem)] md:last:odd:justify-self-center rounded-[1.75rem] bg-white p-2.5 shadow-[0_24px_60px_-28px_rgba(11,11,11,0.24)] border border-line/60 flex flex-col justify-between" style="transition-delay: 180ms;">
+            <div>
+              <!-- Dark 4:3 Thumbnail Preview with Hover Zoom + Custom Cursor -->
+              <a
+                href="https://bukanbotstudio.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                aria-label="Buka live website BUKAN BOT — Free Resource"
+                class="group block aspect-[4/3] w-full bg-ink text-paper rounded-[1.375rem] relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-lime"
+              >
+                <!-- Editorial Fallback Backdrop while Preview Image Loads -->
+                <div class="absolute inset-0 p-7 flex flex-col justify-between z-0">
+                  <div class="flex items-center justify-between text-xs text-paper/55 font-mono">
+                    <span>FREE RESOURCE HUB</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-lime text-ink font-semibold text-[10px]">LIVE</span>
+                  </div>
+                  <div>
+                    <p class="display-tight font-bold text-3xl sm:text-4xl text-paper">
+                      BUKAN BOT<span class="text-lime">.</span>
+                    </p>
+                    <p class="text-xs text-paper/55 font-mono mt-2">
+                      bukanbotstudio.vercel.app
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Static Hero Snapshot (Full 1440px Free Resource Hero, Uncropped) -->
+                <img
+                  src="./preview-freeresource.png"
+                  alt="Preview website BUKAN BOT — Free Resource"
+                  loading="lazy"
+                  decoding="async"
+                  onload="this.classList.remove('opacity-0')"
+                  onerror="this.style.display='none'"
+                  class="relative z-10 w-full h-full object-cover object-center opacity-0 transition-all duration-500 ease-out group-hover:scale-[1.03]"
+                />
+
+                <!-- LIVE Accent Pill -->
+                <span class="absolute top-3.5 left-3.5 z-20 px-2.5 py-1 rounded-full bg-lime text-ink font-mono text-[10px] font-semibold uppercase tracking-[0.12em] shadow-sm">
+                  Live
+                </span>
+              </a>
+
+              <!-- Card Body -->
+              <div class="px-4 pt-6 pb-4">
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <h3 class="text-2xl font-semibold tracking-[-0.02em] text-ink">
+                    BUKAN BOT — Free Resource
+                  </h3>
+                  <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-ash shrink-0">
+                    Resource Hub
+                  </span>
+                </div>
+
+                <p class="text-sm font-normal leading-relaxed text-ink-soft mb-6">
+                  Hub resource gratis untuk eksekusi nyata: 648 prompt siap salin, 79 source code &amp; AI agent lokal, 123 skill open-source, pembuat PRD, serta Motion Studio 135 berbasis browser.
+                </p>
+
+                <!-- Reference 3-Column Spec / Metric Strip -->
+                <dl class="grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                  <div>
+                    <dt class="text-ash mb-1">Prompt</dt>
+                    <dd class="font-semibold text-electric">648 Siap Salin</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Source Code</dt>
+                    <dd class="font-semibold text-ink">79 &amp; AI Agent</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Studio</dt>
+                    <dd class="font-semibold text-ink">135 Motion</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Card Footer Actions (Preserves View Project + Ringkasan Modal UX) -->
+            <div class="px-4 pb-4 flex items-center justify-between gap-3">
+              <button
+                type="button"
+                data-project-id="freeresource"
+                data-cursor-label="Detail"
+                class="project-modal-trigger inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-xs font-semibold transition-colors"
+              >
+                <span>Ringkasan</span>
+              </button>
+
+              <a
+                href="https://bukanbotstudio.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                class="group inline-flex items-center gap-2.5 text-xs font-semibold text-ink"
+              >
+                <span class="editorial-link">View Project</span>
+                <span class="arrow-circle size-11 rounded-full bg-ink text-lime flex items-center justify-center group-hover:bg-lime group-hover:text-ink border border-ink">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION F — LET'S COLLABORATE (WARM PAPER EDITORIAL)
+         ======================================================= -->
+    <section id="collaborate" class="perf-section py-20 sm:py-28 bg-paper text-ink border-t border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <!-- Left: Editorial Callout -->
+          <div class="lg:col-span-7 reveal">
+            <p class="eyebrow mb-4">04 &mdash; Let's Collaborate</p>
+            <h2
+              class="word-reveal display-tight text-[clamp(2.5rem,6vw,4.5rem)] font-semibold text-ink mb-6"
+              data-word-reveal
+            >
+              Let's Build Something Together.
+            </h2>
+            <p class="text-base sm:text-lg font-normal leading-relaxed text-ink-soft max-w-xl mb-9">
+              Punya ide, project, atau peluang kolaborasi? Mari ngobrol dan cari cara untuk membangunnya bersama.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                id="copy-collab-template-btn"
+                type="button"
+                data-cursor-label="Salin"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-ink text-lime font-semibold text-sm hover:bg-lime hover:text-ink border border-ink transition-colors"
+              >
+                <span>Salin Format Pesan Kolaborasi</span>
+              </button>
+              <button
+                id="open-drawer-from-collab"
+                type="button"
+                class="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full border border-line bg-paper-2/60 text-ink font-medium text-sm hover:border-ink hover:bg-white transition-colors"
+              >
+                <span>Website Lainnya</span>
+                <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">&nearr;</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Crisp Recessed Contact Directory -->
+          <div class="lg:col-span-5 reveal">
+            <p class="eyebrow mb-3">
+              Kontak langsung
+            </p>
+            <ul id="contact-channels-list" class="rounded-2xl border border-line bg-white divide-y divide-line overflow-hidden shadow-[0_18px_45px_-28px_rgba(11,11,11,0.18)]">
+              <!-- Populated dynamically from SITE_CONFIG.contacts -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION G — ROUNDED DARK EDITORIAL FOOTER + MARQUEE + GLOW
+       ========================================================= -->
+  <footer
+    id="site-footer"
+    class="relative rounded-t-[2rem] sm:rounded-t-[3rem] bg-ink text-paper pt-16 sm:pt-24 pb-[28vh] sm:pb-[34vh] overflow-hidden"
+  >
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 relative z-10">
+      <!-- Top Statement + Oversized Back-to-Top Circle Button (Reference Motif) -->
+      <div class="flex items-center justify-between gap-6 pb-14 sm:pb-20 border-b border-paper/15">
+        <div>
+          <p class="eyebrow text-paper/45 mb-2">Personal Brand</p>
+          <p class="text-xl sm:text-3xl font-medium tracking-[-0.02em] text-paper">
+            Bukan Sekadar Pakai <span class="text-lime">AI.</span>
+          </p>
+        </div>
+
+        <a
+          href="#top"
+          aria-label="Kembali ke atas"
+          data-cursor-label="Atas"
+          class="group size-16 sm:size-24 rounded-full border border-paper/25 flex items-center justify-center text-paper hover:bg-lime hover:text-ink hover:border-lime transition-colors shrink-0"
+        >
+          <svg class="w-6 h-6 sm:w-8 sm:h-8 -rotate-45 transition-transform duration-300 group-hover:rotate-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- 12-Col Directory Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 py-14 sm:py-16">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="font-display font-bold text-xl tracking-[-0.02em] text-paper">
+            BUKAN BOT<span class="text-lime">.</span>
+          </p>
+          <p class="text-sm sm:text-base text-paper/60 leading-relaxed max-w-sm">
+            Ruang eksperimen digital Zulnan Fahrizan. Membangun produk, workflow AI, dan ekosistem kreatif secara terbuka.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Navigasi</p>
+            <ul class="space-y-2.5 text-sm text-paper/80">
+              <li><a href="#top" class="editorial-link hover:text-lime">Personal Brand</a></li>
+              <li><a href="#about" class="editorial-link hover:text-lime">About &amp; Journey</a></li>
+              <li><a href="#what-i-build" class="editorial-link hover:text-lime">What I Build</a></li>
+              <li><a href="#projects" class="editorial-link hover:text-lime">Featured Projects</a></li>
+              <li><a href="#collaborate" class="editorial-link hover:text-lime">Let's Collaborate</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Sosial</p>
+            <ul id="footer-socials-list" class="space-y-2.5 text-sm text-paper/80">
+              <!-- Populated dynamically from SITE_CONFIG.socials -->
+            </ul>
+          </div>
+
+          <div class="col-span-2 sm:col-span-1">
+            <p class="eyebrow text-paper/45 mb-4">Kontak</p>
+            <ul class="space-y-2.5 text-sm text-paper/80">
+              <li>
+                <a href="mailto:zulnanf@gmail.com" class="editorial-link hover:text-lime break-all">
+                  zulnanf@gmail.com
+                </a>
+              </li>
+              <li class="text-paper/55">+62 895-6262-70070</li>
+              <li class="text-paper/45 font-mono text-xs pt-1">Indonesia</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll-Linked Continuous Marquee Wordmark -->
+    <div class="relative z-10 py-6 sm:py-10 border-t border-b border-paper/12 select-none overflow-hidden" aria-hidden="true">
+      <div id="footer-marquee-track" class="flex items-center whitespace-nowrap will-change-transform">
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper pr-10">
+          BUKAN BOT.
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper/25 pr-10">
+          Zulnan Fahrizan
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-lime pr-10">
+          BUKAN BOT.
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper/25 pr-10">
+          Zulnan Fahrizan
+        </span>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 relative z-10">
+      <p class="eyebrow text-paper/45">&copy; <span id="current-year">2026</span> BUKAN BOT. &mdash; ZULNAN FAHRIZAN</p>
+      <p class="eyebrow text-paper/45">EKSPERIMEN. BANGUN. BUKTIKAN.</p>
+    </div>
+
+    <!-- Scroll-Linked Stepped Pyramid Glow (Reference Footer Signature) -->
+    <div
+      id="footer-glow"
+      aria-hidden="true"
+      class="footer-glow-wrap absolute inset-x-0 bottom-0 h-[30vh] sm:h-[38vh] z-0 grid grid-cols-9 items-end opacity-90 blur-2xl sm:blur-3xl"
+      style="transform: scaleY(0.18);"
+    >
+      <div class="h-[34%] bg-gradient-to-t from-electric via-lime/60 to-transparent"></div>
+      <div class="h-[52%] bg-gradient-to-t from-electric via-cyan-400/75 to-transparent"></div>
+      <div class="h-[72%] bg-gradient-to-t from-electric via-lime/80 to-pink-500/70"></div>
+      <div class="h-[88%] bg-gradient-to-t from-blue-600 via-lime to-fuchsia-500/80"></div>
+      <div class="h-full bg-gradient-to-t from-blue-500 via-lime to-rose-500/85"></div>
+      <div class="h-[88%] bg-gradient-to-t from-blue-600 via-lime to-fuchsia-500/80"></div>
+      <div class="h-[72%] bg-gradient-to-t from-electric via-lime/80 to-pink-500/70"></div>
+      <div class="h-[52%] bg-gradient-to-t from-electric via-cyan-400/75 to-transparent"></div>
+      <div class="h-[34%] bg-gradient-to-t from-electric via-lime/60 to-transparent"></div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT DETAIL MODAL (PRESERVED UX)
+       ========================================================= -->
+  <div
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-ink/80 backdrop-blur-sm"
+  >
+    <div class="w-full max-w-xl rounded-[1.5rem] bg-paper text-ink border border-line p-6 sm:p-9 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-line">
+        <div>
+          <p id="modal-project-category" class="eyebrow text-electric mb-1.5">
+            Category
+          </p>
+          <h3 id="modal-project-title" class="text-2xl sm:text-3xl font-semibold tracking-[-0.025em] text-ink">
+            Project Title
+          </h3>
+        </div>
+        <button
+          id="close-project-modal"
+          type="button"
+          aria-label="Tutup detail project"
+          class="w-10 h-10 rounded-full border border-line flex items-center justify-center text-ink hover:bg-ink hover:text-lime hover:border-ink transition-colors"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="py-6 space-y-5">
+        <p id="modal-project-desc" class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft"></p>
+        <ul id="modal-project-highlights" class="border-t border-line divide-y divide-line text-sm"></ul>
+      </div>
+
+      <div class="pt-5 border-t border-line flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+        <span id="modal-project-status" class="font-mono text-xs uppercase tracking-[0.12em] text-ash">
+          Status
+        </span>
+        <div id="modal-project-action"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST MESSAGE BOX (NO alert() USED)
+       ========================================================= -->
+  <div
+    id="toast-box"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-20 sm:bottom-8 right-5 z-50 max-w-xs px-4 py-3 rounded-xl bg-ink text-paper border border-lime/70 text-xs font-medium shadow-2xl opacity-0 pointer-events-none translate-y-2 transition-all duration-300"
+  >
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- =========================================================
+       CONFIGURATION, MOTION & INTERACTION LOGIC
+       ========================================================= -->
+  <script>
+    /**
+     * =========================================================
+     * SITE_CONFIG — KONFIGURASI KONTEN TERPUSAT
+     * =========================================================
+     */
+    const SITE_CONFIG = {
+      owner: {
+        name: 'Zulnan Fahrizan',
+        brand: 'BUKAN BOT.',
+        portraitUrl: './1091127.png',
+        portraitFallbackUrl:
+          'https://placehold.co/900x1100/121212/262626?text=ZULNAN+FAHRIZAN',
+      },
+
+      // Menu Hamburger Kanan Atas — KHUSUS Website & Layanan Eksternal
+      externalWebsites: [
+        {
+          label: 'Digital Product',
+          description: 'ClipON Store — Katalog produk digital BUKAN BOT.',
+          url: 'https://clipon-verse-mu.vercel.app/',
+          status: 'Live',
+        },
+        {
+          label: 'Free Resource',
+          description: 'BUKAN BOT — Free Resource: 648 prompt, 79 source code & Motion Studio 135.',
+          url: 'https://bukanbotstudio.vercel.app/',
+          status: 'Live',
+        },
+        {
+          label: 'My Project',
+          description: 'Nexa Creative Studio — Creative business ecosystem.',
+          url: 'https://nexacreativestudio-clipon.vercel.app/',
+          status: 'Live',
+        },
+        {
+          label: 'Other Websites',
+          description: 'Website layanan dan ekosistem lainnya.',
+          url: null,
+          status: 'Coming Soon',
+        },
+      ],
+
+      // Detail Featured Projects
+      projects: {
+        clipon: {
+          title: 'ClipON',
+          category: 'Digital Platform',
+          status: 'Live',
+          description:
+            'Platform dengan dua konsep utama: ClipON Store untuk katalog produk digital, serta ClipON Web Editor yang memungkinkan pengguna membangun tampilan toko atau brand mereka sendiri berdasarkan konsep produk ClipON.',
+          highlights: [
+            'ClipON Store — Katalog produk digital terkurasi.',
+            'ClipON Web Editor — Membangun tampilan toko atau brand sendiri berbasis konsep ClipON.',
+          ],
+          url: 'https://clipon-verse-mu.vercel.app/',
+        },
+        nexa: {
+          title: 'Nexa Creative Studio',
+          category: 'Creative Ecosystem',
+          status: 'Live',
+          description:
+            'Creative business ecosystem yang berfokus pada layanan kreatif, media, dan digital labs untuk menghasilkan karya dan solusi digital yang relevan.',
+          highlights: [
+            'Layanan Kreatif — Solusi visual dan strategi kreatif.',
+            'Media — Produksi konten dan storytelling digital.',
+            'Digital Labs — Eksperimen workflow dan teknologi kreatif.',
+          ],
+          url: 'https://nexacreativestudio-clipon.vercel.app/',
+        },
+        freeresource: {
+          title: 'BUKAN BOT — Free Resource',
+          category: 'Resource Hub & Studio',
+          status: 'Live',
+          description:
+            'Hub resource gratis berbasis eksperimen nyata untuk langsung membangun proyek AI, website, otomasi, dan konten video—bukan sekadar koleksi pasif.',
+          highlights: [
+            '648 Prompt & 79 Source Code Siap Eksekusi — AI agent lokal, 123 skill/repo GitHub open-source, dan pembuat PRD (34 preset).',
+            'Motion Studio 135 Berbasis Browser — Render video 9:16 30fps (MP4/WebM) langsung di perangkat dengan 135 motion effect, timeline 3-track, Chroma Key, paket offline .zip & ekspor .tsx.',
+            '100% Gratis & Terbuka — Dilengkapi pencarian cepat (⌘K), preview hasil, dan akses komunitas Discord BUKAN BOT Lab.',
+          ],
+          url: 'https://bukanbotstudio.vercel.app/',
+        },
+      },
+
+      // Kontak Langsung
+      contacts: [
+        {
+          label: 'Email',
+          value: 'zulnanf@gmail.com',
+          href: 'mailto:zulnanf@gmail.com',
+        },
+        {
+          label: 'WhatsApp',
+          value: '+62 895-6262-70070',
+          href: 'https://api.whatsapp.com/send/?phone=62895626270070&text&type=phone_number&app_absent=0',
+        },
+        {
+          label: 'Instagram',
+          value: '@zfahrizan.id',
+          href: 'https://www.instagram.com/zfahrizan.id',
+        },
+        {
+          label: 'TikTok',
+          value: '@zfahrizan.id',
+          href: 'https://www.tiktok.com/@zfahrizan.id',
+        },
+      ],
+
+      // Social Media Footer
+      socials: [
+        {
+          label: 'Instagram',
+          handle: '@zfahrizan.id',
+          url: 'https://www.instagram.com/zfahrizan.id',
+        },
+        {
+          label: 'TikTok',
+          handle: '@zfahrizan.id',
+          url: 'https://www.tiktok.com/@zfahrizan.id',
+        },
+        {
+          label: 'WhatsApp',
+          handle: 'Chat Langsung',
+          url: 'https://api.whatsapp.com/send/?phone=62895626270070&text&type=phone_number&app_absent=0',
+        },
+        {
+          label: 'Email',
+          handle: 'zulnanf@gmail.com',
+          url: 'mailto:zulnanf@gmail.com',
+        },
+      ],
+    };
+
+    // =========================================================
+    // UTILITY: TOAST NOTIFICATION (NO alert() USED)
+    // =========================================================
+    let toastTimer = null;
+    function showToast(message) {
+      const toastBox = document.getElementById('toast-box');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toastBox || !toastMsg) return;
+
+      toastMsg.textContent = message;
+      toastBox.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+      toastBox.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastBox.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+        toastBox.classList.remove('opacity-100', 'translate-y-0');
+      }, 3200);
+    }
+
+    // =========================================================
+    // UTILITY: SAFE CLIPBOARD COPY
+    // =========================================================
+    function copyToClipboard(text, successMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(
+          () => showToast(successMsg),
+          () => fallbackCopy(text, successMsg)
+        );
+        return;
+      }
+      fallbackCopy(text, successMsg);
+    }
+
+    function fallbackCopy(text, successMsg) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Gagal menyalin teks. Silakan salin secara manual.');
+      }
+    }
+
+    // =========================================================
+    // RENDER: HAMBURGER EXTERNAL WEBSITES LIST
+    // =========================================================
+    function renderExternalWebsites() {
+      const listEl = document.getElementById('external-links-list');
+      if (!listEl) return;
+
+      listEl.innerHTML = '';
+      SITE_CONFIG.externalWebsites.forEach((item, idx) => {
+        const num = String(idx + 1).padStart(2, '0');
+        const li = document.createElement('li');
+
+        if (item.url) {
+          li.innerHTML = `
+            <a
+              href="${item.url}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex items-start justify-between gap-4 py-5 hover:pl-1.5 transition-all"
+            >
+              <div class="flex items-start gap-4">
+                <span class="font-mono text-xs text-paper/40 mt-1">${num}</span>
+                <div>
+                  <p class="text-lg font-medium text-paper group-hover:text-lime transition-colors">
+                    ${item.label}
+                  </p>
+                  <p class="text-xs text-paper/55 mt-1 leading-relaxed">
+                    ${item.description}
+                  </p>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-lime shrink-0 mt-1">
+                Buka &nearr;
+              </span>
+            </a>
+          `;
+        } else {
+          li.innerHTML = `
+            <button
+              type="button"
+              class="w-full text-left group flex items-start justify-between gap-4 py-5 opacity-75 hover:opacity-100 transition-opacity"
+              data-coming-soon="${item.label}"
+            >
+              <div class="flex items-start gap-4">
+                <span class="font-mono text-xs text-paper/40 mt-1">${num}</span>
+                <div>
+                  <p class="text-lg font-medium text-paper">
+                    ${item.label}
+                  </p>
+                  <p class="text-xs text-paper/55 mt-1 leading-relaxed">
+                    ${item.description}
+                  </p>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-lime/80 shrink-0 mt-1">
+                ${item.status || 'Coming Soon'}
+              </span>
+            </button>
+          `;
+        }
+
+        listEl.appendChild(li);
+      });
+
+      listEl.querySelectorAll('[data-coming-soon]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-coming-soon');
+          showToast(`${name} — Coming Soon.`);
+        });
+      });
+    }
+
+    // =========================================================
+    // RENDER: CONTACT CHANNELS & FOOTER SOCIALS
+    // =========================================================
+    function renderContacts() {
+      const listEl = document.getElementById('contact-channels-list');
+      if (!listEl) return;
+
+      listEl.innerHTML = '';
+      SITE_CONFIG.contacts.forEach((contact) => {
+        const isExternal = contact.href.startsWith('http');
+        const li = document.createElement('li');
+        li.innerHTML = `
+          <a
+            href="${contact.href}"
+            ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}
+            class="group flex items-center justify-between gap-4 px-5 py-4 hover:bg-paper-2/50 transition-colors"
+          >
+            <div>
+              <p class="eyebrow text-[10px]">${contact.label}</p>
+              <p class="text-sm sm:text-base font-medium text-ink group-hover:text-electric transition-colors mt-0.5">
+                ${contact.value}
+              </p>
+            </div>
+            <span class="arrow-circle size-9 rounded-full border border-line flex items-center justify-center text-ink group-hover:bg-ink group-hover:text-lime group-hover:border-ink" aria-hidden="true">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+              </svg>
+            </span>
+          </a>
+        `;
+        listEl.appendChild(li);
+      });
+    }
+
+    function renderFooterSocials() {
+      const listEl = document.getElementById('footer-socials-list');
+      if (!listEl) return;
+
+      listEl.innerHTML = '';
+      SITE_CONFIG.socials.forEach((social) => {
+        const isExternal = social.url.startsWith('http');
+        const li = document.createElement('li');
+        li.innerHTML = `
+          <a
+            href="${social.url}"
+            ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}
+            class="editorial-link hover:text-lime"
+          >
+            <span>${social.label}</span>
+            <span aria-hidden="true" class="text-xs opacity-60">&nearr;</span>
+          </a>
+        `;
+        listEl.appendChild(li);
+      });
+    }
+
+    // =========================================================
+    // HAMBURGER DRAWER CONTROLLER (PRESERVED UX)
+    // =========================================================
+    function initDrawer() {
+      const openBtn = document.getElementById('hamburger-btn');
+      const collabOpenBtn = document.getElementById('open-drawer-from-collab');
+      const closeBtn = document.getElementById('close-drawer-btn');
+      const drawer = document.getElementById('external-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+
+      function openDrawer() {
+        drawer.classList.add('is-open');
+        backdrop.classList.add('is-open');
+        openBtn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove('is-open');
+        backdrop.classList.remove('is-open');
+        openBtn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openDrawer);
+      if (collabOpenBtn) collabOpenBtn.addEventListener('click', openDrawer);
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+
+      document.querySelectorAll('.drawer-inpage-link').forEach((link) => {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+          closeDrawer();
+        }
+      });
+    }
+
+    // =========================================================
+    // PROJECT DETAIL MODAL CONTROLLER (PRESERVED UX)
+    // =========================================================
+    function initProjectModal() {
+      const modal = document.getElementById('project-modal');
+      const closeBtn = document.getElementById('close-project-modal');
+      const titleEl = document.getElementById('modal-project-title');
+      const catEl = document.getElementById('modal-project-category');
+      const descEl = document.getElementById('modal-project-desc');
+      const highlightsEl = document.getElementById('modal-project-highlights');
+      const statusEl = document.getElementById('modal-project-status');
+      const actionEl = document.getElementById('modal-project-action');
+
+      function openModal(projectId) {
+        const data = SITE_CONFIG.projects[projectId];
+        if (!data) return;
+
+        titleEl.textContent = data.title;
+        catEl.textContent = data.category;
+        descEl.textContent = data.description;
+        statusEl.textContent = `Status: ${data.status}`;
+
+        highlightsEl.innerHTML = '';
+        data.highlights.forEach((point) => {
+          const li = document.createElement('li');
+          li.className = 'py-3 text-ink-soft font-normal';
+          li.textContent = point;
+          highlightsEl.appendChild(li);
+        });
+
+        if (data.url) {
+          actionEl.innerHTML = `
+            <a
+              href="${data.url}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-ink text-lime text-xs font-semibold hover:bg-lime hover:text-ink border border-ink transition-colors"
+            >
+              <span>Kunjungi Website</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          `;
+        } else {
+          actionEl.innerHTML = `
+            <span class="text-xs text-ash">URL belum tersedia</span>
+          `;
+        }
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.project-modal-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const projectId = btn.getAttribute('data-project-id');
+          openModal(projectId);
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    }
+
+    // =========================================================
+    // HERO PORTRAIT FALLBACK & LOCAL FILE PREVIEW LOADER (PRESERVED UX)
+    // =========================================================
+    function initPortraitLoader() {
+      const img = document.getElementById('hero-portrait-img');
+      const fallbackWrap = document.getElementById('portrait-upload-fallback');
+      const fileInput = document.getElementById('portrait-file-input');
+      const toggleUrlBtn = document.getElementById('toggle-url-input-btn');
+      const urlBar = document.getElementById('portrait-url-bar');
+      const urlInput = document.getElementById('portrait-url-input');
+      const applyUrlBtn = document.getElementById('apply-url-btn');
+      if (!img) return;
+
+      function showLoaderUI() {
+        img.classList.add('opacity-0');
+        img.classList.remove('hero-portrait-anim');
+        if (fallbackWrap) fallbackWrap.classList.remove('hidden');
+      }
+
+      function revealLoadedImage(src) {
+        img.classList.remove('opacity-0');
+        img.style.opacity = '1';
+        if (src) img.src = src;
+        if (fallbackWrap) fallbackWrap.classList.add('hidden');
+        if (urlBar) urlBar.classList.add('hidden');
+      }
+
+      try {
+        const savedPreview = sessionStorage.getItem('bukanbot_hero_preview');
+        if (savedPreview) {
+          revealLoadedImage(savedPreview);
+          return;
+        }
+      } catch (err) {
+        // Ignore storage restrictions
+      }
+
+      img.addEventListener('error', () => showLoaderUI());
+      img.addEventListener('load', () => {
+        if (img.naturalWidth > 0) {
+          img.classList.remove('opacity-0');
+          if (fallbackWrap) fallbackWrap.classList.add('hidden');
+        }
+      });
+
+      if (window.__portraitLoadFailed || (img.complete && img.naturalWidth === 0)) {
+        showLoaderUI();
+      }
+
+      let currentObjectUrl = null;
+      if (fileInput) {
+        fileInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+
+          if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
+          currentObjectUrl = URL.createObjectURL(file);
+          revealLoadedImage(currentObjectUrl);
+          showToast('Foto Hero berhasil dimuat di preview.');
+        });
+      }
+
+      if (toggleUrlBtn && urlBar) {
+        toggleUrlBtn.addEventListener('click', () => {
+          urlBar.classList.toggle('hidden');
+          if (!urlBar.classList.contains('hidden') && urlInput) urlInput.focus();
+        });
+      }
+
+      if (applyUrlBtn && urlInput) {
+        applyUrlBtn.addEventListener('click', () => {
+          const cleanUrl = urlInput.value.trim();
+          if (!cleanUrl || !/^https?:\/\//i.test(cleanUrl)) {
+            showToast('Masukkan link gambar yang valid (https://...).');
+            return;
+          }
+          revealLoadedImage(cleanUrl);
+          try {
+            sessionStorage.setItem('bukanbot_hero_preview', cleanUrl);
+          } catch (err) {
+            // Ignore storage errors
+          }
+          showToast('Foto Hero berhasil dimuat dari URL.');
+        });
+      }
+    }
+
+    // =========================================================
+    // HERO PROCEDURAL GRAINY SHADER CANVAS (REFERENCE MOTIF)
+    // =========================================================
+    function initHeroShader() {
+      const canvas = document.getElementById('hero-shader-canvas');
+      if (!canvas) return;
+
+      const ctx = canvas.getContext('2d', { alpha: false });
+      if (!ctx) return;
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let width = 0;
+      let height = 0;
+      let time = 0;
+      let rafId = null;
+
+      // Low-res stippled shader buffer scaled smoothly for crisp organic grain
+      const SCALE = 0.28;
+
+      function resize() {
+        const rect = canvas.getBoundingClientRect();
+        width = Math.max(160, Math.floor(rect.width * SCALE));
+        height = Math.max(120, Math.floor(rect.height * SCALE));
+        canvas.width = width;
+        canvas.height = height;
+      }
+
+      function renderFrame(t) {
+        const imgData = ctx.createImageData(width, height);
+        const data = imgData.data;
+
+        const cx = width * 0.62;
+        const cy = height * 0.44;
+        const invW = 1 / width;
+        const invH = 1 / height;
+
+        for (let y = 0; y < height; y++) {
+          const dy = (y - cy) * invH;
+          for (let x = 0; x < width; x++) {
+            const dx = (x - cx) * invW;
+            const dist = Math.sqrt(dx * dx * 1.4 + dy * dy);
+
+            // Concentric slow-breathing wave rings + organic angle warp
+            const angle = Math.atan2(dy, dx);
+            const wave = Math.sin(dist * 14.0 - t * 1.15 + Math.cos(angle * 3.0 + t * 0.4) * 0.65);
+            const ring = Math.max(0, wave * 0.5 + 0.5);
+
+            // Fast deterministic hash grain
+            const hash = ((x * 374761393 + y * 668265263 + Math.floor(t * 18) * 1442695041) ^ 0x5bf03635) & 255;
+            const grain = (hash / 255 - 0.5) * 26;
+
+            // Blend deep charcoal (#0B0B0B) with warm ash and subtle lime-olive aura
+            const intensity = Math.pow(ring, 2.2) * Math.max(0, 1 - dist * 1.15);
+            const r = Math.min(255, Math.max(8, 12 + intensity * 38 + grain));
+            const g = Math.min(255, Math.max(8, 12 + intensity * 44 + grain));
+            const b = Math.min(255, Math.max(8, 11 + intensity * 26 + grain));
+
+            const idx = (y * width + x) * 4;
+            data[idx] = r;
+            data[idx + 1] = g;
+            data[idx + 2] = b;
+            data[idx + 3] = 255;
+          }
+        }
+
+        ctx.putImageData(imgData, 0, 0);
+      }
+
+      resize();
+      renderFrame(0);
+
+      if (prefersReducedMotion) return;
+
+      let lastFrame = 0;
+      const frameInterval = 1000 / 24; // Smooth 24fps filmic shader grain
+
+      function loop(now) {
+        rafId = window.requestAnimationFrame(loop);
+        if (now - lastFrame < frameInterval) return;
+        // Pause when hero scrolled completely out of view
+        if (window.scrollY > window.innerHeight * 1.15) return;
+        lastFrame = now;
+        time += 0.032;
+        renderFrame(time);
+      }
+
+      window.addEventListener('resize', () => {
+        resize();
+        renderFrame(time);
+      }, { passive: true });
+
+      rafId = window.requestAnimationFrame(loop);
+    }
+
+    // =========================================================
+    // WORD-CLIP REVEAL PREPARER
+    // =========================================================
+    function initWordReveals() {
+      const targets = document.querySelectorAll('[data-word-reveal]');
+      targets.forEach((el) => {
+        const nodes = Array.from(el.childNodes);
+        let wordIndex = 0;
+
+        function wrapWordsInTextNode(textNode, extraClass) {
+          const parts = textNode.textContent.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          parts.forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) {
+              frag.appendChild(document.createTextNode(part));
+            } else {
+              const clip = document.createElement('span');
+              clip.className = 'word-clip';
+              const inner = document.createElement('span');
+              inner.className = 'word-inner' + (extraClass ? ' ' + extraClass : '');
+              inner.style.transitionDelay = `${Math.min(wordIndex * 42, 480)}ms`;
+              inner.textContent = part;
+              clip.appendChild(inner);
+              frag.appendChild(clip);
+              wordIndex++;
+            }
+          });
+          return frag;
+        }
+
+        nodes.forEach((node) => {
+          if (node.nodeType === Node.TEXT_NODE) {
+            node.replaceWith(wrapWordsInTextNode(node));
+          } else if (node.nodeType === Node.ELEMENT_NODE) {
+            // Preserve highlighter wrapper span (e.g. bg-lime pill) while animating its words
+            const childTextNodes = Array.from(node.childNodes).filter((n) => n.nodeType === Node.TEXT_NODE);
+            childTextNodes.forEach((tn) => tn.replaceWith(wrapWordsInTextNode(tn)));
+          }
+        });
+      });
+    }
+
+    // =========================================================
+    // SCROLL EFFECTS: PROGRESS BAR, ADAPTIVE HEADER, PARALLAX,
+    // REVEALS, FLOATING DOCK, MARQUEE & BOTTOM STEPPED GLOW
+    // =========================================================
+    function initScrollAndMotion() {
+      const header = document.getElementById('site-header');
+      const heroSection = document.getElementById('hero-section');
+      const heroBg = document.getElementById('hero-bg-layer');
+      const heroHalo = document.getElementById('hero-halo-circle');
+      const footer = document.getElementById('site-footer');
+      const progressBar = document.getElementById('scroll-progress-bar');
+      const footerGlow = document.getElementById('footer-glow');
+      const marqueeTrack = document.getElementById('footer-marquee-track');
+      const dockLinks = Array.from(document.querySelectorAll('.dock-link'));
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isDesktop = () => window.innerWidth >= 1024;
+
+      // Section elements for Floating Dock active state
+      const trackedSections = ['top', 'about', 'what-i-build', 'projects', 'collaborate']
+        .map((id) => ({ id, el: document.getElementById(id) }))
+        .filter((item) => item.el);
+
+      let marqueeOffset = 0;
+      let lastScrollY = window.scrollY || 0;
+      let ticking = false;
+
+      function updateOnScroll() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0;
+
+        // 1. Top 2px Scroll Progress Bar
+        if (progressBar) {
+          progressBar.style.transform = `scaleX(${progress})`;
+        }
+
+        // 2. Adaptive Header Tone (Transparent on Dark Hero -> Paper on Body -> Dark on Footer)
+        if (header && heroSection && footer) {
+          const heroBottom = heroSection.offsetTop + heroSection.offsetHeight - 85;
+          const footerTop = footer.offsetTop - 80;
+
+          if (scrollY < heroBottom) {
+            header.classList.remove('header-on-paper', 'header-on-dark');
+            if (progressBar) {
+              progressBar.classList.add('bg-lime');
+              progressBar.classList.remove('bg-ink');
+            }
+          } else if (scrollY >= footerTop) {
+            header.classList.remove('header-on-paper');
+            header.classList.add('header-on-dark');
+            if (progressBar) {
+              progressBar.classList.add('bg-lime');
+              progressBar.classList.remove('bg-ink');
+            }
+          } else {
+            header.classList.add('header-on-paper');
+            header.classList.remove('header-on-dark');
+            if (progressBar) {
+              progressBar.classList.remove('bg-lime');
+              progressBar.classList.add('bg-ink');
+            }
+          }
+        }
+
+        // 3. Subtle Hero Portrait & Halo Parallax (Desktop)
+        if (!prefersReducedMotion && isDesktop() && heroSection) {
+          if (scrollY < window.innerHeight * 1.15) {
+            if (heroBg) heroBg.style.transform = `translate3d(0, ${scrollY * 0.12}px, 0)`;
+            if (heroHalo) heroHalo.style.transform = `translate3d(0, ${-scrollY * 0.06}px, 0)`;
+          }
+        } else {
+          if (heroBg && heroBg.style.transform) heroBg.style.transform = '';
+          if (heroHalo && heroHalo.style.transform) heroHalo.style.transform = '';
+        }
+
+        // 4. Stepped Bottom Glow ScaleY linked to Footer visibility
+        if (footerGlow && footer) {
+          const footerRect = footer.getBoundingClientRect();
+          const visibleRatio = Math.min(
+            1,
+            Math.max(0, (window.innerHeight - footerRect.top) / Math.max(footer.offsetHeight * 0.72, 260))
+          );
+          const scaleY = 0.16 + visibleRatio * 0.84;
+          footerGlow.style.transform = `scaleY(${scaleY.toFixed(3)})`;
+        }
+
+        // 5. Floating Dock Active Section Highlight
+        const probeY = scrollY + window.innerHeight * 0.36;
+        let currentId = 'top';
+        for (const sec of trackedSections) {
+          if (probeY >= sec.el.offsetTop) {
+            currentId = sec.id;
+          }
+        }
+        dockLinks.forEach((link) => {
+          link.classList.toggle('is-active', link.getAttribute('data-dock-target') === currentId);
+        });
+
+        // Feed scroll delta into marquee velocity
+        const delta = scrollY - lastScrollY;
+        lastScrollY = scrollY;
+        if (!prefersReducedMotion && marqueeTrack) {
+          marqueeOffset -= delta * 0.25;
+        }
+      }
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(() => {
+            updateOnScroll();
+            ticking = false;
+          });
+        },
+        { passive: true }
+      );
+      updateOnScroll();
+
+      // Continuous Infinite Marquee Loop in Footer
+      if (marqueeTrack && !prefersReducedMotion) {
+        function animateMarquee() {
+          const halfWidth = marqueeTrack.scrollWidth / 2;
+          if (halfWidth > 0) {
+            marqueeOffset -= 0.75;
+            if (marqueeOffset <= -halfWidth) marqueeOffset += halfWidth;
+            if (marqueeOffset > 0) marqueeOffset -= halfWidth;
+            marqueeTrack.style.transform = `translate3d(${marqueeOffset.toFixed(2)}px, 0, 0)`;
+          }
+          window.requestAnimationFrame(animateMarquee);
+        }
+        window.requestAnimationFrame(animateMarquee);
+      }
+
+      // IntersectionObserver for .reveal, .blur-reveal & .word-reveal
+      const revealEls = document.querySelectorAll('.reveal, .blur-reveal, .word-reveal');
+      if ('IntersectionObserver' in window && !prefersReducedMotion) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+    }
+
+    // =========================================================
+    // CUSTOM MORPHING CURSOR (REFERENCE DESKTOP INTERACTION)
+    // =========================================================
+    function initCustomCursor() {
+      const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!canHover || prefersReducedMotion) return;
+
+      const cursorEl = document.getElementById('custom-cursor');
+      const labelEl = document.getElementById('custom-cursor-text');
+      if (!cursorEl || !labelEl) return;
+
+      document.body.classList.add('custom-cursor-active');
+
+      let mouseX = -100;
+      let mouseY = -100;
+      let curX = -100;
+      let curY = -100;
+      let visible = false;
+
+      window.addEventListener(
+        'mousemove',
+        (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          if (!visible) {
+            visible = true;
+            curX = mouseX;
+            curY = mouseY;
+            cursorEl.style.opacity = '1';
+          }
+
+          const target = e.target;
+          const labeled = target && target.closest ? target.closest('[data-cursor-label]') : null;
+          const clickable = target && target.closest ? target.closest('a, button, label') : null;
+
+          if (labeled) {
+            const txt = labeled.getAttribute('data-cursor-label');
+            labelEl.textContent = txt || '';
+            labelEl.classList.remove('opacity-0');
+            cursorEl.classList.add('has-label');
+            cursorEl.classList.remove('is-pointer');
+          } else if (clickable) {
+            labelEl.textContent = '';
+            labelEl.classList.add('opacity-0');
+            cursorEl.classList.remove('has-label');
+            cursorEl.classList.add('is-pointer');
+          } else {
+            labelEl.textContent = '';
+            labelEl.classList.add('opacity-0');
+            cursorEl.classList.remove('has-label', 'is-pointer');
+          }
+        },
+        { passive: true }
+      );
+
+      document.addEventListener('mouseleave', () => {
+        visible = false;
+        cursorEl.style.opacity = '0';
+      });
+
+      function renderCursor() {
+        curX += (mouseX - curX) * 0.22;
+        curY += (mouseY - curY) * 0.22;
+        cursorEl.style.transform = `translate3d(${curX.toFixed(1)}px, ${curY.toFixed(1)}px, 0) translate(-50%, -50%)`;
+        window.requestAnimationFrame(renderCursor);
+      }
+      window.requestAnimationFrame(renderCursor);
+    }
+
+    // =========================================================
+    // COLLABORATION TEMPLATE COPY ACTION (PRESERVED UX)
+    // =========================================================
+    function initCollabTemplate() {
+      const btn = document.getElementById('copy-collab-template-btn');
+      if (!btn) return;
+
+      btn.addEventListener('click', () => {
+        const template = [
+          'Halo Zulnan (BUKAN BOT.),',
+          '',
+          'Saya tertarik untuk ngobrol soal kolaborasi / project:',
+          '- Nama / Brand:',
+          '- Ide / Kebutuhan:',
+          '- Timeline singkat:',
+          '',
+          'Terima kasih!',
+        ].join('\n');
+
+        copyToClipboard(template, 'Format pesan kolaborasi berhasil disalin.');
+      });
+    }
+
+    // =========================================================
+    // BOOTSTRAP ON DOM READY
+    // =========================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        renderExternalWebsites();
+        renderContacts();
+        renderFooterSocials();
+        initDrawer();
+        initProjectModal();
+        initPortraitLoader();
+        initHeroShader();
+        initWordReveals();
+        initScrollAndMotion();
+        initCustomCursor();
+        initCollabTemplate();
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    });
+  </script>
+</body>
+</html>
